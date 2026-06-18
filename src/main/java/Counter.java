@@ -14,4 +14,4 @@ public class Counter extends HttpServlet {
         accesses++;
         out.print("Number of times this servlet has been accessed:" + accesses);
     }
-} 
+}  
